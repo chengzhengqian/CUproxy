@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "CU Proxy Shortcut",
+  "description": "Quickly reopen the current page through Columbia University's EZProxy.",
+  "version": "1.0.0",
+  "permissions": ["tabs"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "commands": {
+    "open-through-ezproxy": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+L"
+      },
+      "description": "Reload the active tab via Columbia EZProxy"
+    }
+  }
+}
